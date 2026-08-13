@@ -1,0 +1,7 @@
+- [[Home|Inicio]]
+- [[Instalación]]
+- [[Board de mesas]]
+- [[Comandas]]
+- [[Menú]]
+- [[Ajustes y TPV]]
+- [[FAQ]]
