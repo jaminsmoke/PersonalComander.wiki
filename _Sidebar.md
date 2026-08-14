@@ -4,4 +4,5 @@
 - [[Comandas]]
 - [[Menú]]
 - [[Ajustes y TPV]]
+- [[Cuenta y establecimiento]]
 - [[FAQ]]

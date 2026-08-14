@@ -18,8 +18,12 @@ El reconocimiento es **en el dispositivo** (no necesita internet) y entiende can
 ## Ciclo de la comanda
 
 1. **Abierta** — se van añadiendo productos.
-2. **Enviada a cocina** — la cocina la recibe.
+2. **Enviada a cocina** — se guarda localmente y, si el dispositivo está ligado a un establecimiento, también se publica una ronda a Personal Bar.
 3. **Cerrada** — se cobra y la mesa vuelve a libre.
+
+En modo **Local** o **Identidad**, enviar a cocina no necesita conexión con un Bar. En modo **Establecimiento**, Personal Bar recibe la ronda para repartirla entre barra y cocina.
+
+Si Personal Bar no responde, la comanda local permanece enviada y la aplicación muestra un aviso. No se pierde el pedido del tablet.
 
 ## Consejos
 

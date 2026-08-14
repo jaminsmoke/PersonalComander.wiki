@@ -20,6 +20,10 @@ El **board** es el plano visual de tu sala. Cada mesa se dibuja según su forma 
 - **Zoom**: usa los botones +/− o el gesto de pellizco.
 - **Ver todo el grid**: botón de ajuste para encuadrar todas las mesas.
 
-## Zonas
+## Salas
 
-Las mesas se organizan por **zonas** (terraza, barra, interior...). Usa la pestaña de zonas para filtrar, o arrastra mesas entre zonas desde el board.
+Las mesas se organizan por **salas** (terraza, barra, interior...). Usa la pestaña de salas para filtrar, o arrastra mesas entre salas desde el board.
+
+Una sala es una zona física del mapa del establecimiento. No es una cuenta, un modo de sesión ni un servidor LAN.
+
+Cuando el dispositivo está ligado a un establecimiento, el mapa puede mostrarse en solo lectura: el local es la fuente compartida del plano y sus mesas.
