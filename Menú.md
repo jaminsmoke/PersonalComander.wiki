@@ -1,3 +1,5 @@
+> **Archivado.** El manual actual (v1.6) está en el [sitio](https://jaminsmoke.github.io/PersonalComander/manual/).
+
 # Menú
 
 Gestiona los productos que se ofrecen en tu restaurante, todo sin conexión.

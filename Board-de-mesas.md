@@ -1,3 +1,5 @@
+> **Archivado.** El manual actual (v1.6) está en el [sitio](https://jaminsmoke.github.io/PersonalComander/manual/).
+
 # Board de mesas
 
 El **board** es el plano visual de tu sala. Cada mesa se dibuja según su forma (redonda, cuadrada, rectangular) y su estado se muestra con un color (semáforo).

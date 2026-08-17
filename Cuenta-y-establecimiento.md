@@ -1,3 +1,5 @@
+> **Archivado.** El manual actual (v1.6) está en el [sitio](https://jaminsmoke.github.io/PersonalComander/manual/).
+
 # Cuenta y establecimiento
 
 > Este flujo está en desarrollo para v1.6. El APK público actual es v1.5.

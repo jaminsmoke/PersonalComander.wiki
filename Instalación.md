@@ -1,3 +1,5 @@
+> **Archivado.** El manual actual (v1.6) está en el [sitio](https://jaminsmoke.github.io/PersonalComander/manual/).
+
 # Instalación
 
 ## Requisitos

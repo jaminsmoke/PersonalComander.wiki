@@ -1,8 +1,2 @@
-- [[Home|Inicio]]
-- [[Instalación]]
-- [[Board de mesas]]
-- [[Comandas]]
-- [[Menú]]
-- [[Ajustes y TPV]]
-- [[Cuenta y establecimiento]]
-- [[FAQ]]
+- [Manual en el sitio](https://jaminsmoke.github.io/PersonalComander/manual/)
+- [Inicio del sitio](https://jaminsmoke.github.io/PersonalComander/)
